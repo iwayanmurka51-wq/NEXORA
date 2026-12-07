@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ITCareer — Your Future Starts in Technology</title>
+<meta name="description" content="Platform edukasi dan pengembangan karier IT untuk siswa SMK TKJ, mahasiswa IT, dan pemula.">
+<meta name="theme-color" content="#0B1220">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Loading -->
+<div id="loader" aria-hidden="true">
+  <div class="loader-ring"></div>
+  <p>IT<span>Career</span></p>
+</div>
+
+<!-- Navbar: floating pill -->
+<header class="nav-wrap">
+  <nav class="nav" id="nav" aria-label="Navigasi utama">
+    <a class="brand" href="#/home" aria-label="ITCareer — Home">
+      <svg width="32" height="32" viewBox="0 0 32 32" aria-hidden="true">
+        <defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2563EB"/><stop offset="1" stop-color="#38BDF8"/></linearGradient></defs>
+        <rect width="32" height="32" rx="10" fill="url(#lg)"/>
+        <path d="M12 11l-5 5 5 5M20 11l5 5-5 5M17 9l-2 14" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+      <span>IT<b>Career</b></span>
+    </a>
+    <ul class="menu" id="menu">
+      <li><a href="#/home" data-nav="home">Home</a></li>
+      <li><a href="#/careers" data-nav="careers">Explore Careers</a></li>
+      <li><a href="#/learning" data-nav="learning">Learning Center</a></li>
+      <li><a href="#/portfolio" data-nav="portfolio">Project Portfolio</a></li>
+      <li><a href="#/prep" data-nav="prep">Career Preparation</a></li>
+      <li><a href="#/jobs" data-nav="jobs">Job &amp; Internship</a></li>
+      <li id="navDash" hidden><a href="#/dashboard" data-nav="dashboard">Dashboard</a></li>
+    </ul>
+    <div class="nav-actions">
+      <button class="icon-btn" data-act="openSearch" aria-label="Cari">⌕</button>
+      <span id="authSlot"><a class="btn primary sm" href="#/auth">Login / Register</a></span>
+      <button class="icon-btn burger" id="burger" aria-label="Buka menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    </div>
+  </nav>
+</header>
+
+<main id="app">
+
+<!-- ================= HOME ================= -->
+<section class="page" id="page-home">
+  <div class="container hero">
+    <div class="hero-text">
+      <span class="eyebrow">Technology Career &amp; Learning Platform</span>
+      <h1 class="hero-title">NEXORA</h1>
+      <p class="slogan">Your Future Starts in Technology.</p>
+      <p class="lead">Explore technology careers, develop professional skills, and prepare yourself for the digital industry.</p>
+      <div class="btn-row">
+        <a class="btn primary" href="#/careers">Explore Careers</a>
+        <a class="btn ghost" href="#/learning">Start Learning</a>
+      </div>
+    </div>
+    <div class="hero-visual" aria-hidden="true">
+      <div class="term">
+        <div class="term-bar"><i></i><i></i><i></i><span>itcareer ~ terminal</span></div>
+        <pre><span class="c-g">$</span> ping future.tech
+<span class="c-m">Reply from 10.0.0.1: time=1ms</span>
+<span class="c-g">$</span> ip addr add 192.168.1.10/24
+<span class="c-m">OK — jaringan terhubung</span>
+<span class="c-g">$</span> learn --path "TKJ → Engineer"
+<span class="c-b">▸ Networking   ████████░░ 80%</span>
+<span class="c-b">▸ Linux Server ██████░░░░ 60%</span>
+<span class="c-g">$</span> <span class="cursor">█</span></pre>
+      </div>
+    </div>
+  </div>
+
+  <div class="container"><div class="stats" id="statsRow"></div></div>
+
+  <div class="container section">
+    <div class="sec-head"><div><h2>Kategori Pembelajaran</h2><p>Mulai dari dasar hingga siap kerja.</p></div><a class="link" href="#/learning">Lihat semua →</a></div>
+    <div class="grid" id="homeCats"></div>
+  </div>
+
+  <div class="container section">
+    <div class="sec-head"><div><h2>Rekomendasi Karier</h2><p>Jalur yang cocok untuk siswa TKJ.</p></div><a class="link" href="#/careers">Jelajahi profesi →</a></div>
+    <div class="grid" id="homeCareers"></div>
+  </div>
+
+  <div class="container section">
+    <div class="sec-head"><div><h2>Proyek Unggulan</h2><p>Contoh portofolio yang bisa kamu tiru.</p></div><a class="link" href="#/portfolio">Buka portofolio →</a></div>
+    <div class="grid" id="homeProjects"></div>
+  </div>
+
+  <div class="container section">
+    <div class="sec-head"><div><h2>Artikel Teknologi</h2><p>Bacaan singkat untuk pemula.</p></div></div>
+    <div class="grid" id="homeArticles"></div>
+  </div>
+
+  <div class="container section">
+    <div class="cta card">
+      <h2>Siap membangun karier di dunia teknologi?</h2>
+      <p>Buat akun, simpan progres belajarmu, dan kumpulkan proyek pertamamu hari ini.</p>
+      <div class="btn-row center"><a class="btn primary" href="#/auth">Mulai Sekarang</a><a class="btn ghost" href="#/careers">Lihat Profesi IT</a></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CAREERS ================= -->
+<section class="page" id="page-careers">
+  <div class="container">
+    <header class="page-head"><span class="eyebrow">Explore Careers</span><h2>Profesi di Dunia IT</h2><p>Pelajari tugas, skill, tools, dan jenjang karier setiap profesi.</p></header>
+    <div class="toolbar">
+      <label class="search"><span>⌕</span><input id="careerSearch" type="search" placeholder="Cari profesi, skill, atau tools…" autocomplete="off"></label>
+      <button class="btn ghost sm" id="careerFavBtn" type="button">★ Favorit saja</button>
+    </div>
+    <div class="chips" id="careerChips"></div>
+    <div class="grid" id="careerGrid"></div>
+  </div>
+</section>
+
+<!-- ================= LEARNING ================= -->
+<section class="page" id="page-learning">
+  <div class="container">
+    <header class="page-head"><span class="eyebrow">Learning Center</span><h2>Pusat Pembelajaran</h2><p>Pilih kategori, pelajari materi, tandai selesai, lalu uji dengan kuis.</p></header>
+    <div class="toolbar">
+      <label class="search"><span>⌕</span><input id="learnSearch" type="search" placeholder="Cari materi, mis. subnetting, firewall…" autocomplete="off"></label>
+    </div>
+    <div id="learnBody"></div>
+  </div>
+</section>
+
+<!-- ================= PORTFOLIO ================= -->
+<section class="page" id="page-portfolio">
+  <div class="container">
+    <header class="page-head"><span class="eyebrow">Project Portfolio</span><h2>Portofolio Proyek IT</h2><p>Dokumentasikan proyekmu. Proyek bertanda “Contoh” hanya untuk inspirasi.</p></header>
+    <div class="toolbar">
+      <label class="search"><span>⌕</span><input id="projSearch" type="search" placeholder="Cari proyek…" autocomplete="off"></label>
+      <button class="btn primary sm" data-act="projAdd" type="button">+ Add Project</button>
+    </div>
+    <div class="chips" id="projChips"></div>
+    <div class="grid" id="projGrid"></div>
+  </div>
+</section>
+
+<!-- ================= CAREER PREP ================= -->
+<section class="page" id="page-prep">
+  <div class="container">
+    <header class="page-head"><span class="eyebrow">Career Preparation</span><h2>Persiapan Karier</h2><p>CV, wawancara, tips melamar, dan panduan PKL dalam satu tempat.</p></header>
+    <div class="tabs" id="prepTabs" role="tablist">
+      <button class="tab active" data-tab="cv" role="tab">CV Builder</button>
+      <button class="tab" data-tab="interview" role="tab">Interview Preparation</button>
+      <button class="tab" data-tab="tips" role="tab">Job Application Tips</button>
+      <button class="tab" data-tab="intern" role="tab">Internship Guide</button>
+    </div>
+
+    <div class="tabpanel active" id="tab-cv">
+      <div class="cv-layout">
+        <form id="cvForm" class="panel" novalidate>
+          <h3>Data CV</h3>
+          <div class="form-grid">
+            <label>Nama Lengkap<input name="fullName" maxlength="80" autocomplete="name"><small class="err" data-for="fullName"></small></label>
+            <label>Email<input name="email" type="email" maxlength="100" autocomplete="email"><small class="err" data-for="email"></small></label>
+            <label>Nomor Telepon<input name="phone" type="tel" maxlength="20" autocomplete="tel"><small class="err" data-for="phone"></small></label>
+            <label>Portfolio (URL)<input name="portfolio" placeholder="https://github.com/username"><small class="err" data-for="portfolio"></small></label>
+          </div>
+          <label>Pendidikan <em>(satu baris per entri)</em><textarea name="edu" rows="3" placeholder="SMK Negeri 1 — Teknik Komputer dan Jaringan (2023–2026)"></textarea><small class="err" data-for="edu"></small></label>
+          <label>Pengalaman <em>(satu baris per entri, boleh kosong)</em><textarea name="exp" rows="3" placeholder="PKL Teknisi Jaringan, PT Contoh (3 bulan)"></textarea></label>
+          <label>Skill <em>(pisahkan dengan koma)</em><input name="skills" placeholder="Subnetting, MikroTik, Linux, HTML/CSS"><small class="err" data-for="skills"></small></label>
+          <label>Deskripsi Diri<textarea name="summary" rows="3" maxlength="400" placeholder="Ringkasan singkat tentang dirimu."></textarea><small class="err" data-for="summary"></small></label>
+          <div class="btn-row"><button class="btn primary" type="submit">Generate CV</button></div>
+        </form>
+        <div class="panel cv-side">
+          <div class="btn-row" id="cvActions" hidden>
+            <button class="btn ghost sm" type="button" data-act="cvEdit">Edit</button>
+            <button class="btn primary sm" type="button" data-act="cvDownload">Download CV (PDF)</button>
+          </div>
+          <p class="hint" id="cvHint" hidden>Di jendela cetak, pilih tujuan <b>Save as PDF</b> / <b>Simpan sebagai PDF</b>.</p>
+          <div id="cvPreview" class="cv-sheet empty">Isi formulir lalu klik <b>Generate CV</b> untuk melihat pratinjau.</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="tabpanel" id="tab-interview"></div>
+    <div class="tabpanel" id="tab-tips"></div>
+    <div class="tabpanel" id="tab-intern"></div>
+  </div>
+</section>
+
+<!-- ================= JOBS ================= -->
+<section class="page" id="page-jobs">
+  <div class="container">
+    <header class="page-head"><span class="eyebrow">Job &amp; Internship</span><h2>Lowongan Kerja &amp; Magang</h2><p>Temukan peluang dan simpan yang menarik.</p></header>
+    <div class="toolbar">
+      <label class="search"><span>⌕</span><input id="jobSearch" type="search" placeholder="Cari posisi, perusahaan, skill…" autocomplete="off"></label>
+    </div>
+    <div class="notice"><b>DEMO</b> Data lowongan di bawah adalah contoh dan bukan dari perusahaan nyata. Tombol <i>Apply Now</i> membuka pencarian lowongan sungguhan di portal karier.</div>
+    <div class="filters">
+      <select id="jobCat" aria-label="Kategori pekerjaan"></select>
+      <select id="jobLoc" aria-label="Lokasi"></select>
+      <select id="jobType" aria-label="Jenis pekerjaan"></select>
+      <label class="check"><input type="checkbox" id="jobSaved"> Tersimpan saja</label>
+    </div>
+    <div class="grid" id="jobGrid"></div>
+  </div>
+</section>
+
+<!-- ================= AUTH ================= -->
+<section class="page" id="page-auth">
+  <div class="container narrow"><div id="authBox"></div></div>
+</section>
+
+<!-- ================= DASHBOARD ================= -->
+<section class="page" id="page-dashboard">
+  <div class="container"><div id="dashBody"></div></div>
+</section>
+
+</main>
+
+<!-- Footer -->
+<footer class="footer">
+  <div class="container foot-grid">
+    <div>
+      <a class="brand" href="#/home"><span>IT<b>Career</b></span></a>
+      <p class="muted">Platform edukasi dan karier IT untuk siswa SMK TKJ, mahasiswa, dan pemula. <br><em>Your Future Starts in Technology.</em></p>
+    </div>
+    <div>
+      <h4>Quick Links</h4>
+      <ul>
+        <li><a href="#/careers">Explore Careers</a></li>
+        <li><a href="#/learning">Learning Center</a></li>
+        <li><a href="#/portfolio">Project Portfolio</a></li>
+        <li><a href="#/jobs">Job &amp; Internship</a></li>
+        <li><a href="#" data-act="contact">Contact</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Social Media</h4>
+      <ul>
+        <li><a href="https://github.com" target="_blank" rel="noopener">GitHub</a></li>
+        <li><a href="https://www.instagram.com" target="_blank" rel="noopener">Instagram</a></li>
+        <li><a href="https://www.youtube.com" target="_blank" rel="noopener">YouTube</a></li>
+        <li><a href="https://www.linkedin.com" target="_blank" rel="noopener">LinkedIn</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="container copy">© <span id="year">2026</span> ITCareer. All rights reserved.</div>
+</footer>
+
+<!-- Modal -->
+<div class="modal" id="modal" hidden>
+  <div class="modal-bg" data-act="closeModal"></div>
+  <div class="modal-box" role="dialog" aria-modal="true">
+    <button class="modal-x" data-act="closeModal" aria-label="Tutup">✕</button>
+    <div id="modalBody"></div>
+  </div>
+</div>
+
+<!-- Toasts -->
+<div id="toasts" aria-live="polite"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
